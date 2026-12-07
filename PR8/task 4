@@ -1,0 +1,10 @@
+m = int(input("Введите стартовое количество организмов: "))
+p = int(input("Введите среднесуточное увеличение в процентах: "))
+n = int(input("Введите количество дней для размножения: "))
+
+population = m
+print("День Размер популяции")
+
+for i in range (1, n + 1):
+    population = population + population * p / 100
+    print(f"{i}     {population}")
