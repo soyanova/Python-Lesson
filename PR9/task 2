@@ -2,15 +2,9 @@ count = 0
 counting = False
 name = input("Введите имя: ")
 while name != "Левон":
-    name = input("Введите имя: ")
+    if counting:
+        count += 1
     if name == "Александра":
         counting = True
-        name = input("Введите имя: ")
-        count += 1
-    if name != "Александра":
-        counting = True
-        name = input("Введите имя: ")
-        count += 1
-    elif name == "Левон":
-        break
+    name = input("Введите имя: ")
 print(count)
