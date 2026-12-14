@@ -1,0 +1,9 @@
+SIZE = 8
+
+for row in range(SIZE):
+    for col in range(SIZE):
+        if (row + col) % 2 == 0:
+            print("W", end=" ")
+        else:
+            print("B", end=" ")
+    print()
