@@ -1,0 +1,13 @@
+word = input("Введите слово:" )
+char_list = list(word)
+reversed_char_list = char_list[::-1]
+
+if char_list == reversed_char_list:
+  result = "Это палидром"
+else:
+  result = "Это не палидром"
+
+print(f'Исходное слово: {word}.')
+print(f'Список символов: {char_list}.')
+print(f'Перевёрнутый список символов: {reversed_char_list}.')
+print(f'Результат: {result}.')
