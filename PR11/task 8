@@ -1,0 +1,14 @@
+import random
+
+num_list = [random.randint(1, 100) for _ in range(5)]
+print(f'Исходный список: {num_list}')
+min_index = 0
+
+for i in range(len(num_list)):
+  if num_list[i] < num_list[min_index]:
+    min_index = i
+
+print(f'Минимальный элемент: {num_list[min_index]} (Индекс {min_index})')
+
+num_list[0], num_list[min_index] = num_list[min_index], num_list[0]
+print(f'Список после изменения: {num_list}')
