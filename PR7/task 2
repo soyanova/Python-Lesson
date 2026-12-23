@@ -1,0 +1,24 @@
+import random
+wait_time = random.randint(1, 7)
+status = input("Введите статус заказа: ")
+match status:
+    case "pending":
+        print("Статус: В ожидании")
+        print("Описание: Ваш заказ ожидает очереди. ")
+        print(f"Время ожидания: {wait_time} дней.")
+    case "processing":
+        print("Статус: В обработке")
+        print("Описание: Ваш заказ обрабатывается. ")
+        print(f"Время ожидания: {wait_time} дней.")
+    case "shipped":
+        print("Статус: В доставке")
+        print("Описание: Ваш заказ отправлен в службу доставки. ")
+        print(f"Время ожидания: {wait_time} дней.")
+    case "delivered":
+        print("Статус: В пункте выдачи")
+        print("Описание: Ваш заказ был доставлен в пункт выдачи. ")
+    case "cancelled":
+        print("Статус: Отменён")
+        print("Описание: Ваш заказ отменён. ")
+    case _:
+        print("Ошибка! Неверный статус заказа.")
