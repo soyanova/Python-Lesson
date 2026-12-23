@@ -1,0 +1,11 @@
+numbers = [10, 20, 30, 40, 50]
+search_value = int(input("Введите число для поиска: "))
+is_found = False
+
+for i in range(len(numbers)):
+  if numbers[i] == search_value:
+    print(f'Число {search_value} найдено под индексом {i}.')
+    is_found = True
+    break
+if is_found == False:
+  print(f'Число {search_value} не обнаружено.')
