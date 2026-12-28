@@ -1,0 +1,16 @@
+ip_address = input().strip()
+
+parts = ip_address.split(".")
+
+if len(parts) != 4:
+    print("НЕТ")
+else:
+    is_valid = True
+    for part in parts:
+        if not part.isdigit():
+            is_valid = False
+            break
+        if not (0 <= int(part) <= 255):
+            is_valid = False
+            break
+    print("ДА" if is_valid else "НЕТ")
