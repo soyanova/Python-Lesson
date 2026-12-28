@@ -1,0 +1,8 @@
+n = int(input("Введите количество строк: "))
+char_list = []
+
+for i in range(n):
+    text = input("Введите текст: ")
+    char_list.extend(text)
+
+print(char_list)
